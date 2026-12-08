@@ -109,7 +109,7 @@
       "zero_since": "2026-10-12"
     },
     "ashby/cursor": {
-      "consecutive_failures": 2508,
+      "consecutive_failures": 2509,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -391,7 +391,7 @@
       "zero_since": null
     },
     "greenhouse/7shifts": {
-      "consecutive_failures": 19285,
+      "consecutive_failures": 19286,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -433,7 +433,7 @@
       "zero_since": null
     },
     "greenhouse/amplitude": {
-      "consecutive_failures": 22270,
+      "consecutive_failures": 22271,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -661,7 +661,7 @@
       "zero_since": null
     },
     "greenhouse/marqeta": {
-      "consecutive_failures": 28691,
+      "consecutive_failures": 28692,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -703,7 +703,7 @@
       "zero_since": null
     },
     "greenhouse/postman": {
-      "consecutive_failures": 25656,
+      "consecutive_failures": 25657,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": "2026-09-16"
@@ -835,7 +835,7 @@
       "zero_since": null
     },
     "greenhouse/xai": {
-      "consecutive_failures": 2492,
+      "consecutive_failures": 2493,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -865,8 +865,8 @@
       "zero_since": null
     },
     "microsoft/canada": {
-      "consecutive_failures": 4,
-      "warned_failures": false,
+      "consecutive_failures": 5,
+      "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
@@ -913,73 +913,73 @@
       "zero_since": null
     },
     "workday/adobe": {
-      "consecutive_failures": 378,
+      "consecutive_failures": 379,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/analogdevices": {
-      "consecutive_failures": 320,
+      "consecutive_failures": 321,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/applyboard": {
-      "consecutive_failures": 604,
+      "consecutive_failures": 605,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/autodesk": {
-      "consecutive_failures": 14,
+      "consecutive_failures": 15,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/bb": {
-      "consecutive_failures": 57,
+      "consecutive_failures": 58,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/blackrock": {
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/bmo": {
-      "consecutive_failures": 3272,
+      "consecutive_failures": 3273,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/broadcom": {
-      "consecutive_failures": 263,
+      "consecutive_failures": 264,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/broadridge": {
-      "consecutive_failures": 284,
+      "consecutive_failures": 285,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/cadence": {
-      "consecutive_failures": 133,
+      "consecutive_failures": 134,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/cae": {
-      "consecutive_failures": 618,
+      "consecutive_failures": 619,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/canadiantirecorporation": {
-      "consecutive_failures": 669,
+      "consecutive_failures": 670,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -991,163 +991,163 @@
       "zero_since": null
     },
     "workday/cibc": {
-      "consecutive_failures": 495,
+      "consecutive_failures": 496,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/ciena": {
-      "consecutive_failures": 974,
+      "consecutive_failures": 975,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/citi": {
-      "consecutive_failures": 58,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/clio": {
-      "consecutive_failures": 908,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/crowdstrike": {
-      "consecutive_failures": 730,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/ebay": {
-      "consecutive_failures": 366,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/fis": {
-      "consecutive_failures": 6,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/fiserv": {
-      "consecutive_failures": 6,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/fmr": {
-      "consecutive_failures": 60,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/hp": {
-      "consecutive_failures": 235,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/hpe": {
       "consecutive_failures": 59,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
+    "workday/clio": {
+      "consecutive_failures": 909,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/crowdstrike": {
+      "consecutive_failures": 731,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/ebay": {
+      "consecutive_failures": 367,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/fis": {
+      "consecutive_failures": 7,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/fiserv": {
+      "consecutive_failures": 7,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/fmr": {
+      "consecutive_failures": 61,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/hp": {
+      "consecutive_failures": 236,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/hpe": {
+      "consecutive_failures": 60,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
     "workday/intactfc": {
-      "consecutive_failures": 2,
+      "consecutive_failures": 3,
       "warned_failures": false,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/intel": {
-      "consecutive_failures": 87,
+      "consecutive_failures": 88,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/interac": {
-      "consecutive_failures": 183,
+      "consecutive_failures": 184,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/manulife": {
-      "consecutive_failures": 541,
+      "consecutive_failures": 542,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/marvell": {
-      "consecutive_failures": 48,
+      "consecutive_failures": 49,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/mastercard": {
-      "consecutive_failures": 56,
+      "consecutive_failures": 57,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/micron": {
-      "consecutive_failures": 87,
+      "consecutive_failures": 88,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/mitel": {
-      "consecutive_failures": 1179,
+      "consecutive_failures": 1180,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/motorolasolutions": {
-      "consecutive_failures": 285,
+      "consecutive_failures": 286,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/ms": {
-      "consecutive_failures": 235,
+      "consecutive_failures": 236,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/nasdaq": {
-      "consecutive_failures": 203,
+      "consecutive_failures": 204,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/nvidia": {
-      "consecutive_failures": 235,
+      "consecutive_failures": 236,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/paloaltonetworks": {
-      "consecutive_failures": 235,
+      "consecutive_failures": 236,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/paypal": {
-      "consecutive_failures": 56,
+      "consecutive_failures": 57,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/rbc": {
-      "consecutive_failures": 825,
+      "consecutive_failures": 826,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/redhat": {
-      "consecutive_failures": 319,
+      "consecutive_failures": 320,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -1159,91 +1159,91 @@
       "zero_since": null
     },
     "workday/sec": {
-      "consecutive_failures": 39,
+      "consecutive_failures": 40,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/snapchat": {
-      "consecutive_failures": 234,
+      "consecutive_failures": 235,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/snyk": {
-      "consecutive_failures": 4,
-      "warned_failures": false,
+      "consecutive_failures": 5,
+      "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/sonyglobal": {
-      "consecutive_failures": 1152,
+      "consecutive_failures": 1153,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/spgi": {
-      "consecutive_failures": 56,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/ssctech": {
-      "consecutive_failures": 143,
-      "warned_failures": true,
-      "warned_zero": false,
-      "zero_since": null
-    },
-    "workday/statestreet": {
       "consecutive_failures": 57,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
+    "workday/ssctech": {
+      "consecutive_failures": 144,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
+    "workday/statestreet": {
+      "consecutive_failures": 58,
+      "warned_failures": true,
+      "warned_zero": false,
+      "zero_since": null
+    },
     "workday/sunlife": {
-      "consecutive_failures": 2265,
+      "consecutive_failures": 2266,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/td": {
-      "consecutive_failures": 1898,
+      "consecutive_failures": 1899,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/telusinternational": {
-      "consecutive_failures": 34693,
+      "consecutive_failures": 34694,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/thomsonreuters": {
-      "consecutive_failures": 443,
+      "consecutive_failures": 444,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/trendmicro": {
-      "consecutive_failures": 7396,
+      "consecutive_failures": 7397,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/tsys": {
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/visa": {
-      "consecutive_failures": 9,
+      "consecutive_failures": 10,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
     },
     "workday/workday": {
-      "consecutive_failures": 320,
+      "consecutive_failures": 321,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -1255,7 +1255,7 @@
       "zero_since": null
     },
     "workday/zoom": {
-      "consecutive_failures": 21,
+      "consecutive_failures": 22,
       "warned_failures": true,
       "warned_zero": false,
       "zero_since": null
@@ -26212,9 +26212,6 @@
     },
     "greenhouse:adyen:8105603": {
       "seen_at": "2026-10-30T08:44:48+00:00"
-    },
-    "greenhouse:adyen:8105757": {
-      "seen_at": "2026-10-09T12:16:58+00:00"
     },
     "greenhouse:adyen:8106754": {
       "seen_at": "2026-10-25T13:57:34+00:00"
@@ -56914,6 +56911,9 @@
     },
     "greenhouse:mongodb:7861722": {
       "seen_at": "2026-11-25T05:24:33+00:00"
+    },
+    "greenhouse:mongodb:7870623": {
+      "seen_at": "2026-12-08T12:17:46+00:00"
     },
     "greenhouse:mongodb:7870848": {
       "seen_at": "2026-11-25T21:41:13+00:00"
@@ -100166,9 +100166,6 @@
     "workday:citi:261000218": {
       "seen_at": "2026-10-22T05:50:09+00:00"
     },
-    "workday:citi:261000220": {
-      "seen_at": "2026-10-09T12:16:58+00:00"
-    },
     "workday:citi:261000225": {
       "seen_at": "2026-11-06T10:59:31+00:00"
     },
@@ -110767,9 +110764,6 @@
     },
     "workday:citi:26999215": {
       "seen_at": "2026-10-14T13:07:12+00:00"
-    },
-    "workday:citi:26999220": {
-      "seen_at": "2026-10-09T12:16:58+00:00"
     },
     "workday:citi:26999227": {
       "seen_at": "2026-10-14T10:02:17+00:00"
@@ -135304,9 +135298,6 @@
     },
     "workday:manulife:JR26091597": {
       "seen_at": "2026-10-21T04:12:50+00:00"
-    },
-    "workday:manulife:JR26091621": {
-      "seen_at": "2026-10-09T12:16:58+00:00"
     },
     "workday:manulife:JR26091622": {
       "seen_at": "2026-10-26T18:27:36+00:00"
@@ -165187,9 +165178,6 @@
     },
     "workday:salesforce:JR357412": {
       "seen_at": "2026-10-28T10:43:37+00:00"
-    },
-    "workday:salesforce:JR357533": {
-      "seen_at": "2026-10-09T12:16:58+00:00"
     },
     "workday:salesforce:JR357575": {
       "seen_at": "2026-10-19T11:57:25+00:00"
